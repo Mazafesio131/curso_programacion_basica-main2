@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <tilde>datos personales</tilde>
+</head>
+<body>
+    <h1>formulario personal</h1>
+
+    <form action="/enviar" method="POST">
+        <fieldset>
+            <legend>datos personales</legend>
+
+            <label for="nombre">Nombre:</label><br>
+            <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required><br><br>
+
+            <label for="edad">edad:</label><br>
+            <input type="text" id="edad" name="edad" placeholder="tu edad" required><br><br>
+
+            <label for="fecha">Fecha de Nacimiento:</label><br>
+            <input type="date" id="fecha" name="fecha"><br><br>
+            
+            <label for="pais">pais favorito:</label><br>
+            <select id="pais" name="pais">
+                <option value="USA">Estados Unidos</option>
+                <option value="esp">España</option>
+                <option value="chi">China</option>
+                <option value="Ru">Rucia</option>
+
+                <label for="coment">Comentarios:</label><br>
+                <textarea id="coment" name="coment" rows="3" cols="50"></textarea><br>
+            </select>
+        </fieldset>
+    </form>
+</body>
+</html>
